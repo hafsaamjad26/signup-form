@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="myform">
+        <h1>Register</h1>
+        <div class="form">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username">
+            <span id="userError"></span>
+        </div>
+        <div class="form">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <span id="emailError"></span>
+        </div>
+        <div class="form">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password">
+            <span id="passwordError"></span>
+        </div>
+        <div class="form">
+            <label for="Age">Age</label>
+            <input type="number" id="age" placeholder="Enter your age">
+            <span id="ageError"></span>
+        </div>
+        <div class="form">
+            <label for="gender">Gender</label>
+            <select id="gender">
+                <option value="">--Select--</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <span id="genderError"></span>
+        </div>
+        <div class="form">
+            <label>
+            <input type="checkbox" id="agree">I agree to terms
+            </label>
+            <span id="agreeError"></span>
+        </div>   
+        <button type="submit">Submit</button>     
+    </form>
+    <script src="script .js">
+    
+  </script>
+</body>
+</html>

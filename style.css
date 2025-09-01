@@ -1,0 +1,79 @@
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: honeydew;
+        }
+        form{
+            background-color: white;
+            padding: 20px;
+            width: 350px;
+            border: 2px solid black;
+            border-radius: 30px;
+            animation: fadeIn 2s ease;
+        }
+        @keyframes fadeIn{
+            from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+        }
+        h1{
+            text-align: center;
+            margin-bottom: 20px;
+            color: maroon;
+        }
+        .form{
+            margin-bottom: 20px;
+            position: relative;
+        }
+        label{
+            font-weight: 800;
+            display: block;
+            margin-bottom: 15px;
+        }
+        input, select{
+            width: 100%;
+            padding: 10px;
+            border: 3px solid #ddd;
+            border-radius: 5px;
+            outline: none;
+            transition:  0.5s;
+        }
+        input:focus, select:focus{
+
+            border-color: maroon;
+        }
+        /* input:valid, select:valid {
+    border-color: green;
+} */
+
+        span{
+            font-size: 0.8rem;
+            color: red;
+            position: absolute;
+            bottom: -18px;
+            left: 5px;
+
+        }
+        button{
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background-color: maroon;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+        button:active{
+            transform: scale(1.03);
+        }
+    
